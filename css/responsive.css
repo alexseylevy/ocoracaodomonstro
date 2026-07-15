@@ -1,0 +1,63 @@
+/* AJUSTES PARA TABLETS (768px) */
+@media (max-width: 768px) {
+    #navbar {
+        padding: 15px 5%;
+    }
+
+    #navbar ul {
+        display: none; /* Em um projeto real, aqui entraríamos com um menu hambúrguer */
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+        letter-spacing: 4px;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .content-section {
+        padding: 60px 5%;
+    }
+}
+
+/* AJUSTES PARA CELULARES (480px) */
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 2.2rem;
+        letter-spacing: 3px;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .logo {
+        font-size: 1rem;
+    }
+
+    .image-wrapper {
+        box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    }
+
+    .text-content p {
+        font-size: 1rem;
+        text-align: justify;
+    }
+
+    .btn-gold {
+        width: 100%;
+        text-align: center;
+        padding: 12px 20px;
+    }
+
+    .social-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .btn-outline {
+        text-align: center;
+    }
+}
